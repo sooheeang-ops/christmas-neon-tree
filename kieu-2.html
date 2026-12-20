@@ -1946,9 +1946,9 @@ def ripple(angle, time):
       return;
     }
     ensureSprites();
-    farFlakes = buildLayer(90, 0.5, 1.1, 8, 16, 0.25, 0.5, 1.2, 3.2, 0.35, 0.85, 2.4, 0);
-    midFlakes = buildLayer(55, 1.2, 2.4, 22, 42, 0.4, 0.7, 7, 16, 0.55, 1.25, 2.8, 8);
-    nearFlakes = buildLayer(18, 4, 9, 55, 95, 0.15, 0.35, 20, 40, 0.5, 1.05, 3.6, 0);
+    farFlakes = buildLayer(125, 0.5, 1.1, 12, 22, 0.25, 0.5, 2, 5, 0.45, 1.05, 2.4, 0);
+    midFlakes = buildLayer(85, 1.2, 2.4, 30, 55, 0.4, 0.7, 10, 22, 0.65, 1.45, 2.8, 8);
+    nearFlakes = buildLayer(28, 4, 9, 70, 120, 0.15, 0.35, 28, 52, 0.6, 1.2, 3.6, 0);
   }
 
   function drawLayer(ctx, list, count, sprite, dt, t, speedScale, windX, allowTwinkle) {
@@ -1994,7 +1994,7 @@ def ripple(angle, time):
     var time = t || 0;
     var isReduced = !!reduced;
     var speedScale = isReduced ? 0.4 : 1;
-    var wind = isReduced ? 0 : (Math.sin(time * 0.23) * 14 + Math.sin(time * 0.09 + 1.3) * 8);
+    var wind = isReduced ? 0 : (Math.sin(time * 0.3) * 22 + Math.sin(time * 0.13 + 1.3) * 12);
 
     ctx.globalCompositeOperation = 'source-over';
     ctx.filter = 'none';
